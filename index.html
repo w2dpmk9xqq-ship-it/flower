@@ -232,7 +232,7 @@
 
   let audioCtx = null, musicStarted = false, audioEl = null;
   try {
-    audioEl = new Audio('nezhnaya.mp3');
+    audioEl = new Audio('v1c025g50000dcoe71vog65ht8bu2rrg.mov');
     audioEl.loop = true;
     audioEl.volume = 0.85;
   } catch (e) {}
@@ -283,7 +283,7 @@
     musicStarted = true;
     hint.style.opacity = '0';
     if (audioEl) {
-      try { audioEl.currentTime = 38; } catch (e) {}
+      try { audioEl.currentTime = 0; } catch (e) {}
       const p = audioEl.play();
       if (p && p.catch) p.catch(() => startSynth());
     } else {
